@@ -1,0 +1,26 @@
+h1{
+    font-size: 100px;
+    color: rgb(194, 69, 69);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    border: 5px solid black;
+}
+h2{
+    font-size: 45px;
+    color: rgb(205, 138, 203);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h3{
+    font-size: 30px;
+    color: darkmagenta;
+}
+body{
+    background-color: lightpink;
+    text-align: center;
+    margin: 25px ;
+    padding: 20px ;
+}
+#top{
+    text-decoration: underline;
+}
+
